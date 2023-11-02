@@ -38,5 +38,9 @@ Esta condición surge del hecho que para definir la ecuación de una parábola s
 
 <img src="https://www.freecodecamp.org/news/content/images/2020/02/sim01.jpg" width="400">
 
+***
+### Bibliografía
 
-
+* https://flexbooks.ck12.org/cbook/c%C3%A1lculo-2.0/section/5.11/primary/lesson/integraci%C3%B3n-num%C3%A9rica%3A-regla-de-simpson-calc-spn/
+* https://www.freecodecamp.org/espanol/news/la-regla-de-simpson-la-formula-y-como-funciona/
+* https://www.geogebra.org/m/tWqP2w
