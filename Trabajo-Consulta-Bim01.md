@@ -1,5 +1,3 @@
-# Trabajo Consulta Bim01
-
 ## ¿Qué es el método de integración numérica Simpson?
 La regla de Simpson es un método que calcula una integral definida al calcular el área de solapamiento de segmentos parabólicos en el intervalo de integración y luego sumándolos. En otras palabras, es la aproximación numérica de integrales definidas.
 
