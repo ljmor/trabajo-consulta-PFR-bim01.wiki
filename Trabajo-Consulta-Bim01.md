@@ -9,9 +9,9 @@ En ella:
 
 **f(x)** es llamado el integrando
 
-**a** = es el límite inferior de integración
+**a** = límite inferior de integración
 
-**b** = es el límite superior de integración
+**b** = límite superior de integración
 
 ***
 
@@ -20,9 +20,9 @@ Para la implementación de este método en Scala 3 se hizo uso de los siguientes
 
 1. Creamos una función "_integracion_" que se encargará de ejecutar el método Simpson
 2. La función "_integracion_" recibe 3 parámetros:
-  > Una función "_func_" cualquiera que será la función a ser integrada, la misma recibe un parámetro **Real** y devuelve un valor **Real**.
+  > * Una función "_func_" cualquiera que será la función a ser integrada, la misma recibe un parámetro **Real** y devuelve un valor **Real**.
 
-  > Los intervalos "_a_" y "_b_" los cuales son enteros.
+  > * Los intervalos "_a_" y "_b_" los cuales son enteros.
 3. Dentro de la función creamos una función lambda encargada de obtener la media de los intervalos "_a_" y "_b_", esta función llamada "_funcX_" recibe dos parámetros enteros (los intervalos "_a_" y "_b_") y retorna un valor real.
 4. Finalmente se desarrolla la lógica que permitirá el cálculo aproximado de la integral de nuestra función.
 
