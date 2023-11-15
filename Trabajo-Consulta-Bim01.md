@@ -26,7 +26,7 @@ Para la implementación de este método en Scala 3 se hizo uso de los siguientes
 3. Dentro de la función creamos una función lambda encargada de obtener la media de los intervalos "_a_" y "_b_", esta función llamada "_funcX_" recibe dos parámetros enteros (los intervalos "_a_" y "_b_") y retorna un valor real.
 4. Finalmente se desarrolla la lógica que permitirá el cálculo aproximado de la integral de nuestra función.
 
-* Adicional a esto se creó un método denominado "_error_" que recibe como parámetros el resultado esperado y el resultado obtenido para posteriormente restarlos y así obtener el margen de error de cada cálculo.
+* Adicional a esto se creó un método denominado "_error_" que recibe como parámetros el resultado esperado y el resultado obtenido para posteriormente restarlos, obtener su absoluto y así conseguir el margen de error de cada cálculo.
 
 A continuación, el código:
 
@@ -45,7 +45,7 @@ val func = (x: Double) => -Math.pow(x, 2) + (8 * x) -12
 
 val result = integracion(func, 3, 5)
 
-val errorFunc = (valEsp: Double, valObt: Double) => valEsp - valObt
+val errorFunc = (valEsp: Double, valObt: Double) => math.abs(valEsp - valObt)
 errorFunc(7.33, result)
 ```
 
